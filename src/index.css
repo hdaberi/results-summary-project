@@ -15,7 +15,6 @@
     /* Neutral colors */
     --color-white: hsl(0, 0%, 100%);
     --color-pale-blue: hsl(221, 100%, 96%);
-    --color-light-lavender: hsl(241, 100%, 89%);
     --color-dark-gray-blue: hsl(224, 30%, 27%);
 
     /* Gradient stops */
@@ -33,14 +32,8 @@
 
     /* Typography */
     --font-family: 'Hanken Grotesk', sans-serif;
-    --font-weight-medium: 500;
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
-    --font-size-body: 18px;
-
-    /* Layout (design canvas widths) */
-    --layout-width-mobile: 375px;
-    --layout-width-desktop: 1440px;
 }
 
 /* استایل‌های پایه و ریست عمومی */

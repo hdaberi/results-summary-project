@@ -96,10 +96,21 @@
     color: var(--item);
 }
 
-.summary-item--reaction { --item: var(--color-light-red); }
-.summary-item--memory { --item: var(--color-orangey-yellow); }
-.summary-item--verbal { --item: var(--color-green-teal); }
-.summary-item--visual { --item: var(--color-cobalt-blue); }
+.summary-item--reaction {
+    --item: var(--color-light-red);
+}
+
+.summary-item--memory {
+    --item: var(--color-orangey-yellow);
+}
+
+.summary-item--verbal {
+    --item: var(--color-green-teal);
+}
+
+.summary-item--visual {
+    --item: var(--color-cobalt-blue);
+}
 
 .summary-score {
     color: var(--color-dark-gray-blue);
@@ -131,7 +142,7 @@
     background-color: var(--color-light-royal-blue);
 }
 
-@media (min-width: 375px) {
+@media only screen and (max-width: 600px) {
     .container {
         height: auto;
     }
