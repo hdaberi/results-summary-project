@@ -1,13 +1,16 @@
+import reactionIcon from "../assets/images/icon-reaction.svg";
 function Summary() {
   return (
     <section className="summary">
-      <h2>Summary</h2>
+      <h2 className="summary-title">Summary</h2>
       <ul className="summary-list">
         <li className="summary-item">
-          <img src="..." alt="" />
-          <span className="summary-category">Reaction</span>
+          <div className="summary-item_right">
+            <img src={reactionIcon} alt="" />
+            <span className="summary-category">Reaction</span>
+          </div>
           <p className="summary-score">
-            <strong>80</strong> / 100
+            <strong>80</strong> / <span>100</span>
           </p>
         </li>
       </ul>

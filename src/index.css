@@ -11,7 +11,11 @@
     --color-orangey-yellow: hsl(39, 100%, 56%);
     --color-green-teal: hsl(166, 100%, 37%);
     --color-cobalt-blue: hsl(234, 85%, 45%);
-
+    /*Primaty background color*/
+    --bg-color-light-red: hsl(0, 100%, 67%, 10%);
+    --bg-color-orangey-yellow: hsl(39, 100%, 56%, 10%);
+    --bg-color-green-teal: hsl(166, 100%, 37%, 10%);
+    --bg-color-cobalt-blue: hsl(234, 85%, 45%, 10%);
     /* Neutral colors */
     --color-white: hsl(0, 0%, 100%);
     --color-pale-blue: hsl(221, 100%, 96%);
