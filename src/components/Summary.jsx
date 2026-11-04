@@ -1,4 +1,3 @@
-
 import { dataFile } from "../data/data.js";
 function Summary() {
   return (
@@ -19,8 +18,9 @@ function Summary() {
 export default Summary;
 
 function SummaryItem({ item }) {
+  const category = item.category.toLowerCase();
   return (
-    <li className="summary-item">
+    <li className={`summary-item summary-item--${category}`}>
       <div className="summary-item_right">
         <img src={item.icon} alt={item.category} />
         <span className="summary-category">{item.category}</span>
