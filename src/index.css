@@ -11,11 +11,7 @@
     --color-orangey-yellow: hsl(39, 100%, 56%);
     --color-green-teal: hsl(166, 100%, 37%);
     --color-cobalt-blue: hsl(234, 85%, 45%);
-    /*Primaty background color*/
-    --bg-color-light-red: hsl(0, 100%, 67%, 5%);
-    --bg-color-orangey-yellow: hsl(39, 100%, 56%, 5%);
-    --bg-color-green-teal: hsl(166, 100%, 37%, 5%);
-    --bg-color-cobalt-blue: hsl(234, 85%, 45%, 5%);
+
     /* Neutral colors */
     --color-white: hsl(0, 0%, 100%);
     --color-pale-blue: hsl(221, 100%, 96%);
@@ -60,6 +56,4 @@ body {
     /* سایز فونت متن اصلی */
     background-color: var(--color-pale-blue);
     min-height: 100vh;
-
-
 }
