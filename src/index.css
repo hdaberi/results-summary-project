@@ -54,8 +54,8 @@ body {
     font-family: var(--font-family);
     font-size: 1rem;
     /* سایز فونت متن اصلی */
-    background-color: var(--color-primary);
+    background-color: var(--color-pale-blue);
     min-height: 100vh;
-    background-color: var(--color-grey-900);
+
 
 }
