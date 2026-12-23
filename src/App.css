@@ -1,14 +1,17 @@
+/* Mobile-first: the base styles are for small screens,
+   the min-width media query at the bottom adds the desktop layout. */
+
 .container {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-block-size: 100dvh;
 }
 
 .card {
     display: flex;
+    flex-direction: column;
+    inline-size: 100%;
     background-color: var(--color-white);
-    border-radius: 2rem;
 }
 
 .result,
@@ -20,16 +23,14 @@
 }
 
 .result {
-    max-inline-size: 55%;
     align-items: center;
     color: var(--color-white);
     background-image: var(--gradient-background);
-    padding: 3rem 1.5rem;
-    border-radius: 2rem;
+    padding: 1rem;
+    border-radius: 0 0 2rem 2rem;
 }
 
 .summary {
-    max-inline-size: 45%;
     align-items: flex-start;
     padding: 1.5rem;
 }
@@ -45,14 +46,14 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    inline-size: 13.75rem;
-    block-size: 13.75rem;
+    inline-size: 9.375rem;
+    block-size: 9.375rem;
     background-image: var(--gradient-circle);
     border-radius: 50%;
 }
 
 .result-score-value {
-    font-size: 5.5rem;
+    font-size: 3.5rem;
     font-weight: var(--font-weight-extrabold);
 }
 
@@ -64,7 +65,7 @@
 
 .result-decription {
     text-wrap: pretty;
-    inline-size: 75%;
+    inline-size: 100%;
     text-align: center;
 }
 
@@ -129,7 +130,6 @@
     font-weight: var(--font-weight-bold);
     letter-spacing: .05em;
     cursor: pointer;
-    transition: .3s ease-in-out;
 }
 
 .btn-primary {
@@ -142,37 +142,45 @@
     background-color: var(--color-light-royal-blue);
 }
 
-@media only screen and (max-width: 37.5em) {
+/* Animate only for users who have not asked the OS to reduce motion. */
+@media (prefers-reduced-motion: no-preference) {
+    .btn {
+        transition: .3s ease-in-out;
+    }
+}
+
+/* Desktop layout: from 601px (37.5625em) wide. */
+@media only screen and (min-width: 37.5625em) {
     .container {
-        min-block-size: auto;
+        min-block-size: 100dvh;
     }
 
     .card {
-        flex-direction: column;
-        inline-size: 100%;
-        border-radius: 0;
-    }
-
-    .summary,
-    .result {
-        max-inline-size: 100%;
+        flex-direction: row;
+        inline-size: auto;
+        border-radius: 2rem;
     }
 
     .result {
-        padding: 1rem;
-        border-radius: 0 0 2rem 2rem;
+        max-inline-size: 55%;
+        padding: 3rem 1.5rem;
+        border-radius: 2rem;
+    }
+
+    .summary {
+        max-inline-size: 45%;
     }
 
     .result-score {
-        inline-size: 9.375rem;
-        block-size: 9.375rem;
+        inline-size: 13.75rem;
+        block-size: 13.75rem;
     }
 
     .result-score-value {
-        font-size: 3.5rem;
+        font-size: 5.5rem;
     }
 
     .result-decription {
-        inline-size: 100%;
+        inline-size: 75%;
     }
 }
