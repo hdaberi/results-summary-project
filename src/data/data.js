@@ -1,26 +1,31 @@
+import iconReaction from "../assets/images/icon-reaction.svg";
+import iconMemory from "../assets/images/icon-memory.svg";
+import iconVerbal from "../assets/images/icon-verbal.svg";
+import iconVisual from "../assets/images/icon-visual.svg";
+
 export const dataFile = [
   {
     id: 1,
     category: "Reaction",
     score: 80,
-    icon: "../src/assets/images/icon-reaction.svg",
+    icon: iconReaction,
   },
   {
     id: 2,
     category: "Memory",
     score: 92,
-    icon: "../src/assets/images/icon-memory.svg",
+    icon: iconMemory,
   },
   {
     id: 3,
     category: "Verbal",
     score: 61,
-    icon: "../src/assets/images/icon-verbal.svg",
+    icon: iconVerbal,
   },
   {
     id: 4,
     category: "Visual",
     score: 72,
-    icon: "../src/assets/images/icon-visual.svg",
+    icon: iconVisual,
   },
 ];

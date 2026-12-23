@@ -48,5 +48,17 @@ body {
     font-size: 1rem;
     /* سایز فونت متن اصلی */
     background-color: var(--color-pale-blue);
-    min-height: 100vh;
+    min-block-size: 100vh;
+}
+
+/* کاهش حرکت برای کاربرانی که در سیستم‌عامل آن را خواسته‌اند */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

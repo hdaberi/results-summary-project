@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 100dvh;
+    min-block-size: 100dvh;
 }
 
 .card {
@@ -16,11 +16,11 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    width: 100%;
+    inline-size: 100%;
 }
 
 .result {
-    max-width: 55%;
+    max-inline-size: 55%;
     align-items: center;
     color: var(--color-white);
     background-image: var(--gradient-background);
@@ -29,7 +29,7 @@
 }
 
 .summary {
-    max-width: 45%;
+    max-inline-size: 45%;
     align-items: flex-start;
     padding: 1.5rem;
 }
@@ -45,8 +45,8 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    width: 220px;
-    height: 220px;
+    inline-size: 13.75rem;
+    block-size: 13.75rem;
     background-image: var(--gradient-circle);
     border-radius: 50%;
 }
@@ -64,7 +64,7 @@
 
 .result-decription {
     text-wrap: pretty;
-    width: 75%;
+    inline-size: 75%;
     text-align: center;
 }
 
@@ -77,7 +77,7 @@
     display: flex;
     flex-direction: column;
     gap: .5rem;
-    width: 100%;
+    inline-size: 100%;
 }
 
 .summary-item {
@@ -85,7 +85,7 @@
     justify-content: space-between;
     padding: 1.2rem;
     border-radius: .75rem;
-    width: 100%;
+    inline-size: 100%;
     background-color: color-mix(in srgb, var(--item) 5%, transparent);
 }
 
@@ -123,7 +123,7 @@
 .btn {
     border-radius: 5rem;
     border: none;
-    width: 100%;
+    inline-size: 100%;
     padding: 1rem;
     color: var(--color-white);
     font-weight: var(--font-weight-bold);
@@ -142,20 +142,20 @@
     background-color: var(--color-light-royal-blue);
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 37.5em) {
     .container {
-        height: auto;
+        min-block-size: auto;
     }
 
     .card {
         flex-direction: column;
-        width: 100%;
+        inline-size: 100%;
         border-radius: 0;
     }
 
     .summary,
     .result {
-        max-width: 100%;
+        max-inline-size: 100%;
     }
 
     .result {
@@ -164,8 +164,8 @@
     }
 
     .result-score {
-        width: 150px;
-        height: 150px;
+        inline-size: 9.375rem;
+        block-size: 9.375rem;
     }
 
     .result-score-value {
@@ -173,6 +173,6 @@
     }
 
     .result-decription {
-        width: 100%;
+        inline-size: 100%;
     }
 }
